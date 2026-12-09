@@ -14,7 +14,7 @@
 <!-- TECH_STACK:START -->
 <h3>🛠 技术栈</h3>
 <p>
-💻 <img height="20" src="https://img.shields.io/badge/C%2B%2B-333333?logo=cplusplus&amp;logoColor=659AD2" alt="C++" /> <img height="20" src="https://img.shields.io/badge/Python-333333?logo=python&amp;logoColor=3776AB" alt="Python" /> <img height="20" src="https://img.shields.io/badge/Shell-333333?logo=gnubash&amp;logoColor=4EAA25" alt="Shell" /> <img height="20" src="https://img.shields.io/badge/PowerShell-333333?logo=powershell&amp;logoColor=5391FE" alt="PowerShell" /> <img height="20" src="https://img.shields.io/badge/Batchfile-333333" alt="Batchfile" /> <img height="20" src="https://img.shields.io/badge/CSS-333333" alt="CSS" /> <img height="20" src="https://img.shields.io/badge/Dockerfile-333333" alt="Dockerfile" /><br />
+💻 <img height="20" src="https://img.shields.io/badge/C%2B%2B-333333?logo=cplusplus&amp;logoColor=659AD2" alt="C++" /> <img height="20" src="https://img.shields.io/badge/Python-333333?logo=python&amp;logoColor=3776AB" alt="Python" /> <img height="20" src="https://img.shields.io/badge/Go-333333?logo=go&amp;logoColor=00ADD8" alt="Go" /> <img height="20" src="https://img.shields.io/badge/Shell-333333?logo=gnubash&amp;logoColor=4EAA25" alt="Shell" /> <img height="20" src="https://img.shields.io/badge/PowerShell-333333?logo=powershell&amp;logoColor=5391FE" alt="PowerShell" /> <img height="20" src="https://img.shields.io/badge/Batchfile-333333" alt="Batchfile" /> <img height="20" src="https://img.shields.io/badge/CSS-333333" alt="CSS" /> <img height="20" src="https://img.shields.io/badge/Dockerfile-333333" alt="Dockerfile" /><br />
 🤖 <img height="20" src="https://img.shields.io/badge/Pinocchio-333333" alt="Pinocchio" /> <img height="20" src="https://img.shields.io/badge/LeRobot-333333?logo=huggingface&amp;logoColor=FFD21E" alt="LeRobot" /> <img height="20" src="https://img.shields.io/badge/MeshCat-333333" alt="MeshCat" /> <img height="20" src="https://img.shields.io/badge/TacCap-333333" alt="TacCap" /><br />
 🔌 <img height="20" src="https://img.shields.io/badge/STM32-333333?logo=stmicroelectronics&amp;logoColor=39A9DC" alt="STM32" /> <img height="20" src="https://img.shields.io/badge/CMSIS--DAP-333333?logo=arm&amp;logoColor=0091BD" alt="CMSIS-DAP" /><br />
 ⚙️ <img height="20" src="https://img.shields.io/badge/CMake-333333?logo=cmake&amp;logoColor=64B54E" alt="CMake" /> <img height="20" src="https://img.shields.io/badge/pybind11-333333" alt="pybind11" /> <img height="20" src="https://img.shields.io/badge/Git-333333?logo=git&amp;logoColor=F05032" alt="Git" /><br />
@@ -30,9 +30,9 @@
 </a>
 <!-- PROJECTS:START -->
 <h3>🚀 最新项目 <sub>每日更新 · <a href="https://github.com/xensexyq?tab=repositories&amp;type=source">全部 →</a></sub></h3>
+<div><a href="https://github.com/xensexyq/cpu-tune" title="Inspect hardware and manage CPU boost and frequency limits on Windows and Linux."><strong>cpu-tune</strong></a> · <code>Go</code> — Inspect hardware and manage CPU boost and frequency limits on Windows and Linux.</div>
 <div><a href="https://github.com/xensexyq/OKVIS2-X-Gemini335L" title="OKVIS2-X with Gemini 335L capture, calibration, CPU/GPU baselines and dense-mapping integration tools."><strong>OKVIS2-X-Gemini335L</strong></a> · <code>C++</code> — OKVIS2-X with Gemini 335L capture, calibration, CPU/GPU baselines and dense-mapping integration tools.</div>
 <div><a href="https://github.com/xensexyq/gemini-isaac-ros-workbench" title="Docker Community workbench for Orbbec Gemini cameras, Isaac ROS visual SLAM and depth mapping."><strong>gemini-isaac-ros-wor&#8203;kbench</strong></a> · <code>Python</code> — Docker Community workbench for Orbbec Gemini cameras, Isaac ROS visual SLAM and depth mapping.</div>
-<div><a href="https://github.com/xensexyq/vio-atlas" title="Curated VIO and visual-inertial SLAM resources: software and hardware synchronization, drivers, calibration and evaluation."><strong>vio-atlas</strong></a> — Curated VIO and visual-inertial SLAM resources: software and hardware synchronization, drivers, calibration and evaluation.</div>
 <!-- PROJECTS:END -->
 
 <details>
@@ -40,6 +40,7 @@
 
 <!-- PORTFOLIO:START -->
 <p><a href="https://github.com/xensexyq/ai-cli-deploy">ai-cli-deploy</a><br /><strong>其他工具与资料</strong> — 一键部署 Codex（ChatGPT 订阅 / DuckCoding 一键切换）与 Claude Code，支持 Linux 与 Windows</p>
+<p><a href="https://github.com/xensexyq/cpu-tune">cpu-tune</a><br /><strong>其他工具与资料</strong> — Inspect hardware and manage CPU boost and frequency limits on Windows and Linux.</p>
 <p><a href="https://github.com/xensexyq/DAP-Downloader">DAP-Downloader</a><br /><strong>嵌入式与设备接口</strong> — Windows CMSIS-DAP firmware downloader for STM32H5</p>
 <p><a href="https://github.com/xensexyq/fastiter-control-sim">fastiter-control-sim</a><br /><strong>机器人控制与仿真</strong></p>
 <p><a href="https://github.com/xensexyq/fastiter-control-sim-win">fastiter-control-sim-win</a><br /><strong>机器人控制与仿真</strong> — Native Windows support for FR3 Pinocchio C++ simulation</p>
