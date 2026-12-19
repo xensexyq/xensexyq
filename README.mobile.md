@@ -1,6 +1,6 @@
-## Hi there! I'm Yuquan Xue 👋
+## Project catalog
 
-[English](README.mobile.md) · [简体中文](README.mobile.zh-CN.md) · [Desktop view](README.md)
+[English](README.mobile.md) · [简体中文](README.mobile.zh-CN.md) · [Profile](README.md)
 
 <h3>👨‍💻 About Me</h3>
 <!-- ABOUT:START -->
@@ -31,8 +31,8 @@
 <!-- PROJECTS:START -->
 <h3>🚀 Latest Projects <sub>daily · <a href="https://github.com/xensexyq?tab=repositories&amp;type=source">All →</a></sub></h3>
 <div><a href="https://github.com/xensexyq/cpu-tune" title="Inspect hardware and manage CPU boost and frequency limits on Windows and Linux."><strong>cpu-tune</strong></a> · <code>Go</code> — Inspect hardware and manage CPU boost and frequency limits on Windows and Linux.</div>
-<div><a href="https://github.com/xensexyq/OKVIS2-X-Gemini335L" title="OKVIS2-X with Gemini 335L capture, calibration, CPU/GPU baselines and dense-mapping integration tools."><strong>OKVIS2-X-Gemini335L</strong></a> · <code>C++</code> — OKVIS2-X with Gemini 335L capture, calibration, CPU/GPU baselines and dense-mapping integration tools.</div>
-<div><a href="https://github.com/xensexyq/gemini-isaac-ros-workbench" title="Docker Community workbench for Orbbec Gemini cameras, Isaac ROS visual SLAM and depth mapping."><strong>gemini-isaac-ros-wor&#8203;kbench</strong></a> · <code>Python</code> — Docker Community workbench for Orbbec Gemini cameras, Isaac ROS visual SLAM and depth mapping.</div>
+<div><a href="https://github.com/xensexyq/OKVIS2-X-Gemini335L" title="Visual-inertial tracking and 3D mapping with the Gemini 335L."><strong>OKVIS2-X-Gemini335L</strong></a> · <code>C++</code> — Visual-inertial tracking and 3D mapping with the Gemini 335L.</div>
+<div><a href="https://github.com/xensexyq/gemini-isaac-ros-workbench" title="Visual SLAM and depth mapping with Isaac ROS and Gemini cameras."><strong>gemini-isaac-ros-wor&#8203;kbench</strong></a> · <code>Python</code> — Visual SLAM and depth mapping with Isaac ROS and Gemini cameras.</div>
 <!-- PROJECTS:END -->
 
 <details>
@@ -41,14 +41,14 @@
 <!-- PORTFOLIO:START -->
 <p><a href="https://github.com/xensexyq/ai-cli-deploy">ai-cli-deploy</a><br /><strong>Other tools and resources</strong> — 一键部署 Codex（ChatGPT 订阅 / DuckCoding 一键切换）与 Claude Code，支持 Linux 与 Windows</p>
 <p><a href="https://github.com/xensexyq/cpu-tune">cpu-tune</a><br /><strong>Other tools and resources</strong> — Inspect hardware and manage CPU boost and frequency limits on Windows and Linux.</p>
-<p><a href="https://github.com/xensexyq/DAP-Downloader">DAP-Downloader</a><br /><strong>Embedded systems and device interfaces</strong> — Windows CMSIS-DAP firmware downloader for STM32H5</p>
+<p><a href="https://github.com/xensexyq/DAP-Downloader">DAP-Downloader</a><br /><strong>Embedded systems and device interfaces</strong> — Flash STM32H5 firmware over CMSIS-DAP on Windows and Linux.</p>
 <p><a href="https://github.com/xensexyq/fastiter-control-sim">fastiter-control-sim</a><br /><strong>Robot control and simulation</strong></p>
-<p><a href="https://github.com/xensexyq/fastiter-control-sim-win">fastiter-control-sim-win</a><br /><strong>Robot control and simulation</strong> — Native Windows support for FR3 Pinocchio C++ simulation</p>
-<p><a href="https://github.com/xensexyq/gemini-isaac-ros-workbench">gemini-isaac-ros-wor&#8203;kbench</a><br /><strong>Vision and state estimation</strong> — Docker Community workbench for Orbbec Gemini cameras, Isaac ROS visual SLAM and depth mapping.</p>
-<p><a href="https://github.com/xensexyq/modbus-force-reader">modbus-force-reader</a><br /><strong>Embedded systems and device interfaces</strong> — 通过 USB 转 RS485 读取并打印 Modbus RTU 力传感器寄存器值</p>
-<p><a href="https://github.com/xensexyq/OKVIS2-X-Gemini335L">OKVIS2-X-Gemini335L</a><br /><strong>Vision and state estimation</strong> — OKVIS2-X with Gemini 335L capture, calibration, CPU/GPU baselines and dense-mapping integration tools.</p>
+<p><a href="https://github.com/xensexyq/fastiter-control-sim-win">fastiter-control-sim-win</a><br /><strong>Robot control and simulation</strong> — Franka FR3 arm simulation on Windows with Pinocchio.</p>
+<p><a href="https://github.com/xensexyq/gemini-isaac-ros-workbench">gemini-isaac-ros-wor&#8203;kbench</a><br /><strong>Vision and state estimation</strong> — Visual SLAM and depth mapping with Isaac ROS and Gemini cameras.</p>
+<p><a href="https://github.com/xensexyq/modbus-force-reader">modbus-force-reader</a><br /><strong>Embedded systems and device interfaces</strong> — Read Modbus force sensors through a USB-to-RS485 adapter.</p>
+<p><a href="https://github.com/xensexyq/OKVIS2-X-Gemini335L">OKVIS2-X-Gemini335L</a><br /><strong>Vision and state estimation</strong> — Visual-inertial tracking and 3D mapping with the Gemini 335L.</p>
 <p><a href="https://github.com/xensexyq/rime-simplified-deploy">rime-simplified-deploy</a><br /><strong>Other tools and resources</strong> — IBus Rime 简体中文一键部署：让 luna&#95;pinyin&#95;simp 稳定输出简体（Linux）</p>
-<p><a href="https://github.com/xensexyq/vio-atlas">vio-atlas</a><br /><strong>Vision and state estimation</strong> — Curated VIO and visual-inertial SLAM resources: software and hardware synchronization, drivers, calibration and evaluation.</p>
+<p><a href="https://github.com/xensexyq/vio-atlas">vio-atlas</a><br /><strong>Vision and state estimation</strong> — A curated guide to VIO and visual-inertial SLAM tools.</p>
 <!-- PORTFOLIO:END -->
 
 These are my public repositories, including integrations and resource collections. Projects built on Pinocchio, Isaac ROS or OKVIS2-X retain their upstream authorship; see each repository for scope and credits.

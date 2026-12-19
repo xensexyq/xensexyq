@@ -67,6 +67,8 @@ function renderPortfolio(repos, owner, language = 'en') {
 }
 
 function renderProfile(previous, repos, owner, language = 'en', languages = [], texts = []) {
+  // Compact profiles use GitHub's native pins. Only the full catalogs need generated content.
+  if (/^<!-- profile:manual -->\r?\n/.test(previous)) return previous;
   let next = replaceMarkedSection(previous, renderAbout(repos, owner, language),
     '<!-- ABOUT:START -->', '<!-- ABOUT:END -->', 'ABOUT');
   next = replaceMarkedSection(next, renderPortfolio(repos, owner, language),

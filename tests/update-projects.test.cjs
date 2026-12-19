@@ -265,7 +265,7 @@ test('long generated names and descriptions wrap without changing text or URLs',
   assert.ok(portfolio.replaceAll('&#8203;', '').includes(name));
 });
 
-test('content refresh preserves equal-height desktop and single-column mobile layouts', () => {
+test('refresh preserves compact profiles and updates only the single-column catalogs', () => {
   const fs = require('node:fs');
   const path = require('node:path');
   for (const [file, language] of [['README.md','en'],['README.en.md','en'],['README.zh-CN.md','zh'],['README.mobile.md','en'],['README.mobile.zh-CN.md','zh']]) {
@@ -278,10 +278,13 @@ test('content refresh preserves equal-height desktop and single-column mobile la
       assert.ok(!next.includes('<table'));
       assert.ok(next.includes('README.mobile.zh-CN.md'));
     } else {
-      assert.equal((next.match(/<table>/g) || []).length, 1);
-      assert.equal((next.match(/<tr>/g) || []).length, 1);
-      assert.equal((next.match(/<td width="50%" valign="top">/g) || []).length, 2);
-      assert.ok(next.includes('README.mobile'));
+      assert.equal(next, source);
+      assert.ok(next.startsWith('<!-- profile:manual -->'));
+      assert.ok(!next.includes('<table'));
+      assert.ok(next.includes('(assets/robotics.png)'));
+      assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'robotics.png')));
+      assert.equal((next.match(/^- /gm) || []).length, 5);
+      assert.ok(next.includes(language === 'en' ? '(README.zh-CN.md)' : '(README.md)'));
     }
     assert.ok(!next.includes('height="650"'));
     assert.equal((next.match(/mailto:nxuerobot@gmail.com/g) || []).length, 1);
