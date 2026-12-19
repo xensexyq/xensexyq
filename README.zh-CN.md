@@ -1,7 +1,7 @@
 <!-- profile:manual -->
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/robotics.png">
-  <img src="assets/robotics.svg" alt="挥手的小机器人和周围的开发工具图标">
+  <img src="assets/robotics-motion.svg" alt="挥手的小机器人和周围的开发工具图标">
 </picture>
 
 - 🤖 我为**机器人和嵌入式系统**开发工具。

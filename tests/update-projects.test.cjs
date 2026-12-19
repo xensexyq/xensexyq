@@ -281,9 +281,9 @@ test('refresh preserves compact profiles and updates only the single-column cata
       assert.equal(next, source);
       assert.ok(next.startsWith('<!-- profile:manual -->'));
       assert.ok(!next.includes('<table'));
-      assert.ok(next.includes('src="assets/robotics.svg"'));
+      assert.ok(next.includes('src="assets/robotics-motion.svg"'));
       assert.ok(next.includes('media="(prefers-reduced-motion: reduce)" srcset="assets/robotics.png"'));
-      assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'robotics.svg')));
+      assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'robotics-motion.svg')));
       assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'robotics.png')));
       assert.equal((next.match(/^- /gm) || []).length, 5);
       assert.ok(next.includes(language === 'en' ? '(README.zh-CN.md)' : '(README.md)'));
