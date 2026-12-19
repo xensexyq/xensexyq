@@ -1,5 +1,8 @@
 <!-- profile:manual -->
-![A waving robot surrounded by robotics and embedded development tools](assets/robotics.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/robotics.png">
+  <img src="assets/robotics.svg" alt="A waving robot surrounded by robotics and embedded development tools">
+</picture>
 
 - 🤖 I build tools for **robotics and embedded systems**.
 - 🦾 I simulate **robot arms** and plan their motion.

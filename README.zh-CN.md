@@ -1,5 +1,8 @@
 <!-- profile:manual -->
-![挥手的小机器人和周围的开发工具图标](assets/robotics.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/robotics.png">
+  <img src="assets/robotics.svg" alt="挥手的小机器人和周围的开发工具图标">
+</picture>
 
 - 🤖 我为**机器人和嵌入式系统**开发工具。
 - 🦾 我做**机械臂仿真与轨迹规划**。
